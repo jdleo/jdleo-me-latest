@@ -133,6 +133,7 @@ ${published ? `<meta property="article:published_time" content="${published}T12:
 <meta name="twitter:image" content="${SITE.url}${image}">
 <meta name="twitter:image:alt" content="${esc(title)}">
 ${ld.map((o) => `<script type="application/ld+json">${JSON.stringify(o)}</script>`).join('\n')}
+<script defer src="/_vercel/insights/script.js"></script>
 <style>${CSS}</style>`;
 }
 
